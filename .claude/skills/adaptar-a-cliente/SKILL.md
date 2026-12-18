@@ -1,16 +1,16 @@
 ---
 name: adaptar-a-cliente
 description: |
-  Del brief de un cliente a una instancia de CRM Inmobiliario adaptada, desplegada y probada,
+  Del brief de un cliente a una instancia de Real property adaptada, desplegada y probada,
   en un solo flujo: entender, especificar, configurar, construir modulos, desplegar en
   Coolify, probar y entregar. Es la skill orquestadora del flujo one-shot.
   Activar cuando el usuario dice: adapta el CRM para <cliente>, nuevo cliente, quiero un
-  CRM para una <nicho>, personaliza CRM Inmobiliario, despliega una instancia para <cliente>,
+  CRM para una <nicho>, personaliza Real property, despliega una instancia para <cliente>,
   o pega un brief de cliente.
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Skill
 ---
 
-# Adaptar CRM Inmobiliario a un cliente
+# Adaptar Real property a un cliente
 
 > Entrada: $ARGUMENTS (brief, prompt o nombre del cliente)
 

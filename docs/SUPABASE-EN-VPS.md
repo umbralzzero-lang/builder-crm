@@ -1,13 +1,13 @@
 # Base de datos y Auth en tu propio VPS
 
-CRM Inmobiliario funciona con Supabase cloud, que es el camino corto. Esta guia es para el
+Real property funciona con Supabase cloud, que es el camino corto. Esta guia es para el
 otro caso: **todo en tu VPS, sin cuenta de Supabase**. Sirve para un servidor de demos,
 para un cliente que no quiere datos fuera de su infraestructura, o para no sumar una
 suscripcion por instancia.
 
 ## Lo que hace falta de verdad
 
-CRM Inmobiliario usa Supabase **solo para autenticacion**. Todas las consultas de datos van
+Real property usa Supabase **solo para autenticacion**. Todas las consultas de datos van
 por Drizzle contra Postgres. No usa PostgREST, ni Realtime, ni Storage de Supabase: los
 documentos van directo a un bucket S3.
 
@@ -122,7 +122,7 @@ Con otro proxy, lo mismo con un recorte de prefijo. Un Caddy de 20 MB tambien si
   4.3 no permite marcar una variable como de build. Desde 1.2.2 el servidor le entrega
   esa configuracion al navegador al ejecutar, asi que alcanza con tenerlas en runtime y
   volver a desplegar. Si lo seguis viendo, comproba que el bloque este en la pagina:
-  `curl -s https://crm.tudominio.com/login | grep crm-inmobiliario-config`.
+  `curl -s https://crm.tudominio.com/login | grep real-property-config`.
 - **La cookie de sesion.** La libreria la nombra con la primera etiqueta del host de
   Supabase. Con `auth-demo.midominio.com` la cookie es `sb-auth-demo-auth-token`. Si
   cambias ese host, las sesiones abiertas dejan de valer.

@@ -1,7 +1,7 @@
 ---
 name: actualizar-desde-original
 description: |
-  Trae una version nueva del repo original de CRM Inmobiliario a una instancia ya adaptada
+  Trae una version nueva del repo original de Real property a una instancia ya adaptada
   (fork o clon de un cliente) sin perder la personalizacion: upstream, merge, migraciones,
   verificacion. Activar cuando el usuario dice: actualiza el CRM, hay version nueva, trae
   los cambios del original, sync con upstream, actualizar desde el repo original.

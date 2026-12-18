@@ -1,7 +1,7 @@
 ---
 name: deploy-coolify
 description: |
-  Despliega una instancia nueva de CRM Inmobiliario de principio a fin: base y Auth (Supabase
+  Despliega una instancia nueva de Real property de principio a fin: base y Auth (Supabase
   cloud o autoalojados en el mismo Coolify), migraciones, primer admin, aplicacion en
   Coolify (Dockerfile) con sus variables, deploy, health check y datos demo. Activar
   cuando el usuario dice: despliega, deploy, subilo a Coolify, levanta la instancia,

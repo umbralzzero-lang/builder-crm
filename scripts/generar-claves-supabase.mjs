@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // ============================================================================
-// CRM Inmobiliario - claves para un Supabase autoalojado
+// Real property - claves para un Supabase autoalojado
 // ============================================================================
 // Supabase cloud te da las claves hechas. Autoalojado no: la clave anonima y la de
 // servicio son JWT firmados con TU secreto, y tienen que ser los mismos que use

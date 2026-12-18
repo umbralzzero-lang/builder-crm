@@ -1,4 +1,4 @@
-# Brief del cliente — CRM Inmobiliario
+# Brief del cliente — Real property
 
 Lo que Claude Code necesita saber para adaptar una instancia. Se llena antes de escribir
 una sola linea: es la entrada del flujo one-shot (`adaptar-a-cliente`), y de el sale
@@ -7,7 +7,7 @@ una sola linea: es la entrada del flujo one-shot (`adaptar-a-cliente`), y de el 
 **Como se usa.** Copia este archivo a `specs/<cliente>/brief.md`, llenalo y abri Claude
 Code en el repo:
 
-> Adapta CRM Inmobiliario para <cliente> con el brief de specs/<cliente>/brief.md y
+> Adapta Real property para <cliente> con el brief de specs/<cliente>/brief.md y
 > desplegalo en mi Coolify.
 
 Tambien sirve pegado en el chat sin crear el archivo.

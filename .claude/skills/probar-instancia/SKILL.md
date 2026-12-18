@@ -1,7 +1,7 @@
 ---
 name: probar-instancia
 description: |
-  Autoverificacion de una instancia de CRM Inmobiliario (local o desplegada): health check,
+  Autoverificacion de una instancia de Real property (local o desplegada): health check,
   inicio de sesion, marca y pipeline aplicados, conversacion de prueba por el simulador
   con respuesta del agente y cambio de etapa, y modulos activos. Corrige hasta que pase.
   Activar cuando el usuario dice: proba la instancia, verifica que funcione, autoverifica,

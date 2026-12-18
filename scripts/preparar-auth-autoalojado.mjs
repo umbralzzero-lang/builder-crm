@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // ============================================================================
-// CRM Inmobiliario - preparar una base propia para Supabase Auth autoalojado
+// Real property - preparar una base propia para Supabase Auth autoalojado
 // ============================================================================
 // Supabase cloud trae de fabrica cosas que un Postgres normal no tiene y que las
 // migraciones del CRM dan por sentadas:

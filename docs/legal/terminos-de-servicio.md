@@ -1,4 +1,4 @@
-# Términos de servicio — CRM Inmobiliario
+# Términos de servicio — Real property
 
 > BORRADOR. Plantilla para revisar con un abogado uruguayo antes de usarla con clientes. Completar los campos entre corchetes.
 
@@ -7,7 +7,7 @@
 **Cliente:** la inmobiliaria o persona que contrata el servicio.
 
 ## 1. Objeto
-El Prestador instala, configura y opera una instancia del software CRM Inmobiliario para el Cliente, con bandeja de mensajes (WhatsApp, Instagram y Messenger), gestión de contactos, pipeline y un agente de inteligencia artificial que responde y actualiza la información.
+El Prestador instala, configura y opera una instancia del software Real property para el Cliente, con bandeja de mensajes (WhatsApp, Instagram y Messenger), gestión de contactos, pipeline y un agente de inteligencia artificial que responde y actualiza la información.
 
 ## 2. Alcance y niveles de servicio
 - Disponibilidad objetivo: [99 %] mensual, excluyendo mantenimientos programados avisados con [48] horas de anticipación.

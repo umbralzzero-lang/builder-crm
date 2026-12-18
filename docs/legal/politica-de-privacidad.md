@@ -1,4 +1,4 @@
-# Política de privacidad — CRM Inmobiliario
+# Política de privacidad — Real property
 
 > BORRADOR. Plantilla para publicar en la web del Cliente o del Prestador. Revisar con un abogado antes de publicarla.
 

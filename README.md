@@ -1,4 +1,4 @@
-# CRM Inmobiliario
+# Real property
 
 **Un ARM open source y self-hosted: el CRM agentico que actua en vez de esperar.** Una
 bandeja para WhatsApp, Instagram y Messenger donde el agente de IA no espera a que
@@ -15,7 +15,7 @@ los limites: [`docs/AGENTE.md`](docs/AGENTE.md).
 Open source, licencia **MIT**: usalo, modificalo, desplegalo para tus clientes y cobra
 por eso. Nació como proyecto open source.
 
-> *"Adapta CRM Inmobiliario para una inmobiliaria llamada Casa Sur, con modulo de
+> *"Adapta Real property para una inmobiliaria llamada Casa Sur, con modulo de
 > propiedades y agendamiento de visitas, y despliegalo en mi Coolify."*
 > Claude escribe la spec, configura, construye, despliega, prueba y entrega la URL.
 
@@ -59,7 +59,7 @@ por eso. Nació como proyecto open source.
 ## Probarlo en tu PC (2 minutos, sin crear ninguna cuenta)
 
 ```bash
-git clone https://github.com/diegovasquez-ai/builder-crm.git && cd crm-inmobiliario
+git clone https://github.com/diegovasquez-ai/builder-crm.git && cd real-property
 npm install
 npm run local
 ```

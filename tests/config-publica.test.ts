@@ -52,6 +52,6 @@ describe("configuracion publica", () => {
   it("no cambia el id del bloque sin querer", () => {
     // El layout lo escribe y el navegador lo busca por este id: si cambia en un lado y
     // no en el otro, el cliente de Supabase del navegador nace vacio y nada avisa.
-    expect(ID_CONFIG_PUBLICA).toBe("crm-inmobiliario-config");
+    expect(ID_CONFIG_PUBLICA).toBe("real-property-config");
   });
 });

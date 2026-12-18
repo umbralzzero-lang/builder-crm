@@ -1,5 +1,5 @@
 -- ============================================================================
--- CRM Inmobiliario - borrar un contacto tiene que llevarse lo que cuelga de el
+-- Real property - borrar un contacto tiene que llevarse lo que cuelga de el
 -- ============================================================================
 -- Tres claves ajenas hacia contacts quedaron en NO ACTION: activities, deals y
 -- messages. Con eso, DELETE /api/contacts/:id falla en cuanto el contacto tiene una

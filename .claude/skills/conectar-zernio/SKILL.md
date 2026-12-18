@@ -2,7 +2,7 @@
 name: conectar-zernio
 description: |
   Conecta WhatsApp, Instagram DM y Facebook Messenger de un cliente a una instancia de
-  CRM Inmobiliario a traves de Zernio: credenciales, webhook por API, cuentas, prueba de punta
+  Real property a traves de Zernio: credenciales, webhook por API, cuentas, prueba de punta
   a punta y diagnostico. Activar cuando el usuario dice: conecta WhatsApp, conecta
   Instagram/Messenger, configura Zernio, no entran mensajes, el webhook no funciona.
 allowed-tools: Read, Edit, Bash, Grep

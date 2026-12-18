@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # ============================================================================
-# CRM Inmobiliario - imagen de produccion (Coolify / docker compose)
+# Real property - imagen de produccion (Coolify / docker compose)
 # ============================================================================
 # Tres etapas: deps (npm ci) -> builder (next build, standalone) -> runner (minima,
 # usuario sin privilegios, migraciones al arrancar, healthcheck sobre /api/health).

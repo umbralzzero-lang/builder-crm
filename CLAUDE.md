@@ -1,6 +1,6 @@
-# CRM Inmobiliario — guia para Claude Code
+# Real property — guia para Claude Code
 
-CRM Inmobiliario es el CRM que entregamos a nuestros clientes:
+Real property es el CRM que entregamos a nuestros clientes:
 una bandeja unica de **WhatsApp, Instagram y Messenger** con un **agente de IA** que
 califica leads, mueve el pipeline y deja la ficha al dia. Cada miembro clona este repo,
 despliega **una instancia por cliente** (Coolify + Supabase) y la adapta con Claude
@@ -52,7 +52,7 @@ muestra la zona del cliente.
 
 ## Flujo one-shot (de un prompt a una instancia funcionando)
 
-Prompt tipico: *"Adapta CRM Inmobiliario para una inmobiliaria llamada Casa Sur, con modulo
+Prompt tipico: *"Adapta Real property para una inmobiliaria llamada Casa Sur, con modulo
 de propiedades y agendamiento de visitas, y despliegalo en mi Coolify."*
 
 | Paso | Que pasa | Skill |

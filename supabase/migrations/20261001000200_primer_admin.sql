@@ -1,5 +1,5 @@
 -- ============================================================================
--- CRM Inmobiliario - alta automatica en team_members y primer administrador
+-- Real property - alta automatica en team_members y primer administrador
 -- ============================================================================
 -- Supabase Auth dice QUIEN entro; `team_members` dice QUE ES (admin o asesor).
 -- Este trigger crea la fila espejo al nacer el usuario de Auth:

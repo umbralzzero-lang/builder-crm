@@ -16,8 +16,8 @@ import modulos from "./modulos.json";
 export default definirConfig({
   marca: {
     // Nombre de trabajo: se cambia aqui cuando se elija la marca definitiva.
-    nombre: "CRM Inmobiliario",
-    nombreCorto: "CRM Inmo",
+    nombre: "Real property",
+    nombreCorto: "Real property",
     descripcion: "CRM inmobiliario con agente de IA en WhatsApp, Instagram y Messenger.",
     logo: "/marca/logo.png",
     icono: "/marca/icono.png",

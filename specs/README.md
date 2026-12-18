@@ -1,6 +1,6 @@
 # specs/
 
-Especificaciones de CRM Inmobiliario. Una spec se escribe **antes** del codigo
+Especificaciones de Real property. Una spec se escribe **antes** del codigo
 (constitucion, principio II). Si se escribio despues, lo dice en su encabezado.
 
 | Carpeta | Que hay |

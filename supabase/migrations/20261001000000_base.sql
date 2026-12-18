@@ -1,5 +1,5 @@
 -- ============================================================================
--- CRM Inmobiliario - migracion base (schema completo del nucleo)
+-- Real property - migracion base (schema completo del nucleo)
 -- ============================================================================
 -- Generada desde src/db/schema.ts con drizzle-kit y completada a mano con lo que
 -- Drizzle no describe: extensiones, indices, funciones SQL y filas semilla.

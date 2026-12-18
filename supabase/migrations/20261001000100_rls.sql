@@ -1,5 +1,5 @@
 -- ============================================================================
--- CRM Inmobiliario - Row Level Security
+-- Real property - Row Level Security
 -- ============================================================================
 -- Por que: la anon key viaja en el navegador y, sin RLS, PostgREST deja leer y
 -- escribir cualquier tabla de `public` con ella. La app escribe por Drizzle con el

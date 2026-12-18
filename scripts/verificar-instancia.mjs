@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Autoverificacion de una instancia de CRM Inmobiliario (local o desplegada).
+// Autoverificacion de una instancia de Real property (local o desplegada).
 //
 //   node scripts/verificar-instancia.mjs --url https://crm.cliente.com \
 //     --email admin@cliente.com --password '...' --secreto '<AGENT_WORKER_SECRET>' \
@@ -166,7 +166,7 @@ try {
     // La plantilla viene con la marca de la plantilla original. Para una instancia de cliente
     // eso hay que cambiarlo en config/cliente.ts, y olvidarselo no da ningun error:
     // simplemente el cliente ve el logo de la plantilla original. Por eso se avisa.
-    if (!marcaEsperada && json.name === "CRM Inmobiliario") {
+    if (!marcaEsperada && json.name === "Real property") {
       resultados.push({
         check: "Marca propia del cliente",
         estado: "INFO",

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // ============================================================================
-// CRM Inmobiliario - correrlo en tu PC sin crear una cuenta en ningun lado
+// Real property - correrlo en tu PC sin crear una cuenta en ningun lado
 // ============================================================================
 //
 //   npm run local                 arranca (la primera vez prepara todo)
