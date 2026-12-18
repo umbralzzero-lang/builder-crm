@@ -7,7 +7,7 @@ import { formatRelativeDate } from "@/lib/constants";
  * El contenedor corre en UTC (una imagen compartida por muchas instancias no puede traer
  * la zona horneada), asi que la fecha que el agente recibe en su prompt tiene que
  * resolverse en la zona del negocio. Si no, de noche le dice "manana" al cliente: desde
- * las 21:00 en Chile el proceso ya esta en el dia siguiente. No hay excepcion ni log; el
+ * las 21:00 en Uruguay el proceso ya esta en el dia siguiente. No hay excepcion ni log; el
  * sintoma es un agente que se equivoco de dia. Ver specs/nucleo/11-zona-horaria.md.
  */
 

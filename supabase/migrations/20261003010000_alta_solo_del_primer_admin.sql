@@ -1,5 +1,5 @@
 -- ============================================================================
--- Builder CRM - que el alta automatica sea SOLO la del primer administrador
+-- CRM Inmobiliario - que el alta automatica sea SOLO la del primer administrador
 -- ============================================================================
 -- El disparador daba de alta en team_members a CUALQUIER usuario nuevo de Auth, con
 -- rol asesor y activo. Como el endpoint de registro de Supabase Auth es publico por

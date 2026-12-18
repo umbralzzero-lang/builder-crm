@@ -1,4 +1,4 @@
-# CI de Builder CRM: tests + typecheck + lint + build, con modulos apagados y con la
+# CI de CRM Inmobiliario: tests + typecheck + lint + build, con modulos apagados y con la
 # plantilla inmobiliaria activa (los dos extremos que un cliente puede desplegar).
 #
 # No necesita credenciales, y la falta de DATABASE_URL es a proposito: el build no debe
@@ -10,7 +10,7 @@ name: CI
 
 on:
   push:
-    branches: [main, builder-crm]
+    branches: [main, crm-inmobiliario]
   pull_request:
 
 concurrency:

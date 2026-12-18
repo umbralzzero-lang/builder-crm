@@ -53,7 +53,7 @@ const PERSONAS = [
  * Valores de relleno para los campos de texto del contacto. Genericos a proposito: el
  * nicho los aporta en `config.demo.valoresTexto` (la plantilla de inmobiliaria pone
  * comunas, una clinica pondria especialidades). Hasta 2.0.1 aca habia comunas de
- * Santiago escritas a mano, asi que adaptar el CRM a otro rubro obligaba a editar el
+ * Montevideo escritas a mano, asi que adaptar el CRM a otro rubro obligaba a editar el
  * nucleo.
  */
 const VALORES_TEXTO_GENERICOS = ["Centro", "Norte", "Sur", "Oriente", "Poniente", "Zona 1", "Zona 2", "Zona 3"];

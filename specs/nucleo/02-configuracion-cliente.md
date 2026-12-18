@@ -61,7 +61,7 @@ conflictos. El brief exige: cambiar nombre, logo, colores y pipeline de un clien
 
 ## Configuracion y modulos
 
-Crea `config/cliente.ts` (valores por defecto de Builder CRM) y `public/marca/`.
+Crea `config/cliente.ts` (valores por defecto de CRM Inmobiliario) y `public/marca/`.
 `modulos` todavia no se consume para enrutar (Fase 4): aqui solo se define y valida.
 
 ## Modelo de datos

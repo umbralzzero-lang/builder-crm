@@ -1,7 +1,7 @@
 ---
 name: deploy-coolify
 description: |
-  Despliega una instancia nueva de Builder CRM de principio a fin: base y Auth (Supabase
+  Despliega una instancia nueva de CRM Inmobiliario de principio a fin: base y Auth (Supabase
   cloud o autoalojados en el mismo Coolify), migraciones, primer admin, aplicacion en
   Coolify (Dockerfile) con sus variables, deploy, health check y datos demo. Activar
   cuando el usuario dice: despliega, deploy, subilo a Coolify, levanta la instancia,
@@ -59,7 +59,7 @@ migraciones).
 ### B) Autoalojado en el mismo Coolify (Postgres + GoTrue)
 
 Todo en el VPS del miembro: sin cuenta de Supabase, sin pausas y sin costo por cliente.
-**Es el camino de la instancia de demostracion de IA Builder Lab.** A cambio, los
+**Es el camino de la instancia de demostración.** A cambio, los
 respaldos y las actualizaciones son suyos.
 
 Guia completa, con las variables de GoTrue y lo que se rompe si se saltea un paso:

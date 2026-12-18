@@ -1,4 +1,4 @@
-# Builder CRM
+# CRM Inmobiliario
 
 **Un ARM open source y self-hosted: el CRM agentico que actua en vez de esperar.** Una
 bandeja para WhatsApp, Instagram y Messenger donde el agente de IA no espera a que
@@ -13,10 +13,9 @@ sobre el CRM. Que hace exactamente el agente, con que herramientas y donde se le
 los limites: [`docs/AGENTE.md`](docs/AGENTE.md).
 
 Open source, licencia **MIT**: usalo, modificalo, desplegalo para tus clientes y cobra
-por eso. Nacio dentro de la comunidad IA Builder Lab, que es donde se ensena a usarlo,
-pero no hace falta ser miembro de nada para que sea tuyo.
+por eso. Nació como proyecto open source.
 
-> *"Adapta Builder CRM para una inmobiliaria llamada Casa Sur, con modulo de
+> *"Adapta CRM Inmobiliario para una inmobiliaria llamada Casa Sur, con modulo de
 > propiedades y agendamiento de visitas, y despliegalo en mi Coolify."*
 > Claude escribe la spec, configura, construye, despliega, prueba y entrega la URL.
 
@@ -60,7 +59,7 @@ pero no hace falta ser miembro de nada para que sea tuyo.
 ## Probarlo en tu PC (2 minutos, sin crear ninguna cuenta)
 
 ```bash
-git clone https://github.com/diegovasquez-ai/builder-crm.git && cd builder-crm
+git clone https://github.com/diegovasquez-ai/builder-crm.git && cd crm-inmobiliario
 npm install
 npm run local
 ```

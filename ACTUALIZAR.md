@@ -1,6 +1,6 @@
 # Actualizar una instancia desde el repo original
 
-Cada cliente vive en su propio repo (fork o clon de Builder CRM) con su zona del
+Cada cliente vive en su propio repo (fork o clon de CRM Inmobiliario) con su zona del
 cliente encima del nucleo. Traer una version nueva del original es un merge: si la
 adaptacion respeto las zonas, no hay conflictos. Esto mismo lo hace la skill
 `actualizar-desde-original`.

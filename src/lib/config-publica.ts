@@ -37,7 +37,7 @@ function leerBooleano(valor: string | undefined): boolean {
   return ["true", "1", "si", "sí", "yes", "on"].includes((valor ?? "").trim().toLowerCase());
 }
 
-export const ID_CONFIG_PUBLICA = "builder-crm-config";
+export const ID_CONFIG_PUBLICA = "crm-inmobiliario-config";
 
 export function configPublica(): ConfigPublica {
   return {

@@ -13,7 +13,7 @@ UTC.
 
 Eso ya esta fallando, sin ninguna funcion de agenda de por medio: el prompt del agente
 incluye `{{fecha}}` ("la fecha de hoy es ..."), y esa fecha se calcula con la zona del
-proceso. En Chile, desde las 21:00 hasta la medianoche, el agente cree que ya es el dia
+proceso. En Uruguay, desde las 21:00 hasta la medianoche, el agente cree que ya es el dia
 siguiente. Un cliente que escribe a las 22:00 un miercoles y pregunta "atienden manana?"
 recibe la respuesta corrida un dia. El canal donde pasa es WhatsApp, de noche, que es
 justo cuando mas se usa.
@@ -38,7 +38,7 @@ ve como un agente que se equivoco de dia.
 
 ## Escenarios
 
-1. **Configurar** — el miembro pone `zonaHoraria: "America/Santiago"` en
+1. **Configurar** — el miembro pone `zonaHoraria: "America/Montevideo"` en
    `config/cliente.ts` y la instancia usa esa zona para todo lo que sea dia u hora.
 2. **Equivocarse** — el miembro escribe `"America/Santigo"` (con un error de tipeo) y la
    configuracion se rechaza al validar, con el nombre del campo y el valor en el
@@ -53,7 +53,7 @@ ve como un agente que se equivoco de dia.
 ## Requisitos
 
 - FR-001 El esquema de configuracion DEBE aceptar `zonaHoraria`, un identificador IANA
-  (`America/Santiago`, `America/Mexico_City`, `Europe/Madrid`).
+  (`America/Montevideo`, `America/Mexico_City`, `Europe/Madrid`).
 - FR-002 El esquema DEBE rechazar un valor que el entorno no reconozca como zona
   horaria, con un mensaje que incluya el valor recibido.
 - FR-003 El valor por defecto DEBE ser `UTC`, para no mover las fechas de una instancia
@@ -71,7 +71,7 @@ ve como un agente que se equivoco de dia.
 `config/cliente.ts` suma una clave:
 
 ```ts
-zonaHoraria: "America/Santiago",
+zonaHoraria: "America/Montevideo",
 ```
 
 `config/plantillas/inmobiliaria.ts` la declara tambien. Ningun modulo nuevo.

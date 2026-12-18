@@ -32,7 +32,7 @@ const zonaIana = z
     } catch {
       ctx.addIssue({
         code: "custom",
-        message: `zona horaria desconocida: "${valor}". Va un identificador IANA, como America/Santiago, America/Mexico_City o Europe/Madrid`,
+        message: `zona horaria desconocida: "${valor}". Va un identificador IANA, como America/Montevideo, America/Mexico_City o Europe/Madrid`,
       });
     }
   });

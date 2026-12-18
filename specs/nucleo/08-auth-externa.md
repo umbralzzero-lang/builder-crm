@@ -18,7 +18,7 @@ cualquiera con una cuenta de Gmail entraria al CRM del cliente.
 
 ## Decisiones del dueno
 
-- D1 (2026-10-04) Se agrega al repo de la comunidad, opcional y **apagado de fabrica**.
+- D1 (2026-10-04) Se agrega al repo original, opcional y **apagado de fabrica**.
 - D2 (2026-10-04) El CRM no tiene variables propias para esto: se configura en el
   servidor de autenticacion y el CRM se adapta solo.
 

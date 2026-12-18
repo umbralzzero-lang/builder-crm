@@ -56,4 +56,4 @@ Por cada modulo que la adaptacion creo:
    activa sola).
 
 Commit: `Agregar plantilla <nicho>`. Si el repo es un fork, abre un PR al repo original
-para que la plantilla llegue a toda la comunidad.
+para que la plantilla llegue a todas las instancias.

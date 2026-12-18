@@ -1,4 +1,4 @@
-# Constitucion de Builder CRM
+# Constitucion de CRM Inmobiliario
 
 Principios no negociables del proyecto. Toda spec, todo modulo y toda sesion de Claude
 Code se rigen por esto. Cambiarla es una decision del dueno del repo y se registra en

@@ -1,4 +1,4 @@
-# Builder CRM - docker compose (la base de datos y el auth son Supabase, no van aqui).
+# CRM Inmobiliario - docker compose (la base de datos y el auth son Supabase, no van aqui).
 #
 #   cp .env.example .env   # completar
 #   docker compose up -d --build
@@ -17,7 +17,7 @@ services:
         NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
         NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-http://localhost:3000}
         NEXT_PUBLIC_VAPID_PUBLIC_KEY: ${NEXT_PUBLIC_VAPID_PUBLIC_KEY:-}
-    image: builder-crm:local
+    image: crm-inmobiliario:local
     env_file:
       - .env
     ports:

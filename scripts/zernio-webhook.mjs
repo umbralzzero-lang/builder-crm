@@ -22,7 +22,7 @@ const API_BASE = process.env.ZERNIO_API_BASE || "https://zernio.com/api/v1";
 const API_KEY = process.env.ZERNIO_API_KEY || "";
 const SECRET = process.env.ZERNIO_WEBHOOK_SECRET || "";
 
-const WEBHOOK_NAME = "Builder CRM";
+const WEBHOOK_NAME = "CRM Inmobiliario";
 const WEBHOOK_PATH = "/api/webhooks/zernio";
 
 // Espeja SUBSCRIBED_EVENTS de src/lib/zernio/webhooks.ts. Suscribirse a menos deja

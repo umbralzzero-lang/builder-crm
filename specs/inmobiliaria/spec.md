@@ -28,7 +28,7 @@ pipeline visible para el equipo.
 
 ## Escenarios
 
-1. **Recibir** — Un lead escribe por WhatsApp "hola, vi el depto de Providencia":
+1. **Recibir** — Un lead escribe por WhatsApp "hola, vi el apto de Pocitos":
    entra a la bandeja, el agente responde en segundos con los datos del catalogo y
    pregunta operacion y presupuesto.
 2. **Calificar** — Con operacion, tipo, zona y presupuesto conocidos, el agente guarda
@@ -98,7 +98,7 @@ Tools: las genericas + `buscar_propiedades`, `buscar_info_propiedades`,
 
 - CA-001 `probar-instancia` en verde contra `https://crm.casasur.ejemplo` con
   `--marca "Casa Sur" --etapas nuevo,calificado,visita_agendada --modulos propiedades,visitas`.
-- CA-002 En `/simulador`, el guion "busco un depto de 2 dormitorios en Providencia,
+- CA-002 En `/simulador`, el guion "busco un apto de 2 dormitorios en Pocitos,
   tengo 150 mil para comprar" termina con campos cargados y la operacion en
   "Calificado"; "quiero visitarlo" crea la visita y mueve a "Visita agendada".
 - CA-003 Un asesor no ve los leads de otro asesor en `/contacts` ni en `/reportes`.

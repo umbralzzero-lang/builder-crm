@@ -1,4 +1,4 @@
-# Brief del cliente — Builder CRM
+# Brief del cliente — CRM Inmobiliario
 
 Lo que Claude Code necesita saber para adaptar una instancia. Se llena antes de escribir
 una sola linea: es la entrada del flujo one-shot (`adaptar-a-cliente`), y de el sale
@@ -7,7 +7,7 @@ una sola linea: es la entrada del flujo one-shot (`adaptar-a-cliente`), y de el 
 **Como se usa.** Copia este archivo a `specs/<cliente>/brief.md`, llenalo y abri Claude
 Code en el repo:
 
-> Adapta Builder CRM para <cliente> con el brief de specs/<cliente>/brief.md y
+> Adapta CRM Inmobiliario para <cliente> con el brief de specs/<cliente>/brief.md y
 > desplegalo en mi Coolify.
 
 Tambien sirve pegado en el chat sin crear el archivo.
@@ -28,7 +28,7 @@ pasas a Claude, pegalas en el chat, no en el archivo.
 **1. Cliente y nicho**
 Nombre tal cual se escribe, y a que se dedica en una linea.
 
-> Ejemplo: Casa Sur, inmobiliaria que vende y arrienda departamentos en Santiago.
+> Ejemplo: Casa Sur, inmobiliaria que vende y arrienda apartamentos en Montevideo.
 
 El nicho decide el punto de partida: si existe `config/plantillas/<nicho>.ts` se arranca
 de ahi y se ajusta. Hoy existe `inmobiliaria`. Si no existe, se arma desde cero (y
@@ -81,7 +81,7 @@ pendiente. Los archivos van en `public/marca/` como `logo.png` e `icono.png`.
 **Idioma** (`es` o `en`), **moneda** (codigo de tres letras: `USD`, `CLP`, `MXN`, `EUR`)
 y **como se llama al rol** en pantalla: Asesor, Vendedor, Agente, Ejecutivo, Consultor.
 
-**Zona horaria del negocio**, en formato IANA: `America/Santiago`,
+**Zona horaria del negocio**, en formato IANA: `America/Montevideo`,
 `America/Mexico_City`, `America/Bogota`, `Europe/Madrid`. No es un detalle cosmetico: es
 la zona con la que el agente decide que dia es hoy, y el servidor corre en UTC. Si queda
 mal, el cliente que escribe a las 22:00 recibe la respuesta corrida un dia.

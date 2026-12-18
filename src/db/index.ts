@@ -92,13 +92,13 @@ function crearCliente() {
  * caliente y la base embebida es un archivo con un solo dueno: una segunda instancia
  * sobre la misma carpeta no abre.
  */
-const almacen = globalThis as unknown as { __dbBuilderCrm?: BaseDeDatos };
+const almacen = globalThis as unknown as { __dbCRMInmobiliario?: BaseDeDatos };
 let instancia: BaseDeDatos | null = null;
 
 function obtenerCliente(): BaseDeDatos {
   if (modoLocal()) {
-    almacen.__dbBuilderCrm ??= crearClienteLocal();
-    return almacen.__dbBuilderCrm;
+    almacen.__dbCRMInmobiliario ??= crearClienteLocal();
+    return almacen.__dbCRMInmobiliario;
   }
   instancia ??= crearCliente();
   return instancia;
