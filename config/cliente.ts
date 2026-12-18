@@ -15,21 +15,21 @@ import modulos from "./modulos.json";
  */
 export default definirConfig({
   marca: {
-    nombre: "Builder CRM",
-    nombreCorto: "Builder",
-    descripcion: "El CRM multicanal con agente de IA de la comunidad IA Builder Lab.",
+    // Nombre de trabajo: se cambia aqui cuando se elija la marca definitiva.
+    nombre: "CRM Inmobiliario",
+    nombreCorto: "CRM Inmo",
+    descripcion: "CRM inmobiliario con agente de IA en WhatsApp, Instagram y Messenger.",
     logo: "/marca/logo.png",
     icono: "/marca/icono.png",
-    // Medidos del logo de IA Builder Lab: el cian del anillo sobre el carbon del fondo.
-    colorPrimario: "#3CF5F5",
-    colorSidebar: "#171E21",
+    colorPrimario: "#1E6F5C",
+    colorSidebar: "#0F1A17",
   },
 
   idioma: "es",
   moneda: "USD",
   // La del negocio del cliente, no la tuya: decide el dia que el agente le nombra a
   // quien escribe de noche. America/Mexico_City, America/Bogota, Europe/Madrid...
-  zonaHoraria: "America/Santiago",
+  zonaHoraria: "America/Montevideo",
 
   roles: {
     etiquetaAsesor: "Asesor",

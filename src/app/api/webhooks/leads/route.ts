@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { emitContactCreated } from "@/lib/contacts/events";
 import { db } from "@/db";
@@ -80,10 +81,18 @@ function extractFields(
  * Webhook generico de leads: formularios, landings, Zapier/Make, Meta Lead Ads via un
  * intermediario... Publico por el prefijo /api/webhooks; se protege con
  * LEADS_WEBHOOK_SECRET (header `x-webhook-secret`). Si la variable esta vacia, se
- * acepta el secreto guardado en crm_settings (clave `webhook_secret`); sin ninguno de
- * los dos, el endpoint queda abierto (solo para pruebas).
+ * acepta el secreto guardado en crm_settings (clave `webhook_secret`). Sin ninguno de
+ * los dos, se rechaza todo (fail-closed): nadie puede crear contactos sin secreto.
  */
 export const dynamic = "force-dynamic";
+
+/** Compara en tiempo constante; distinta longitud = distinto. */
+function iguales(a: string, b: string): boolean {
+  const ba = Buffer.from(a, "utf8");
+  const bb = Buffer.from(b, "utf8");
+  if (ba.length !== bb.length) return false;
+  return crypto.timingSafeEqual(ba, bb);
+}
 
 export async function POST(request: NextRequest) {
   let secreto = process.env.LEADS_WEBHOOK_SECRET || "";
@@ -96,14 +105,13 @@ export async function POST(request: NextRequest) {
     secreto = stored?.value ?? "";
   }
 
-  if (secreto) {
-    const secretHeader = request.headers.get("x-webhook-secret");
-    if (!secretHeader || secretHeader !== secreto) {
-      return NextResponse.json(
-        { error: "Secret invalido o faltante" },
-        { status: 401 }
-      );
-    }
+  // Fail-closed: sin secreto configurado no se acepta ningun lead.
+  const secretHeader = request.headers.get("x-webhook-secret") ?? "";
+  if (!secreto || !secretHeader || !iguales(secretHeader, secreto)) {
+    return NextResponse.json(
+      { error: "Secret invalido o faltante" },
+      { status: 401 }
+    );
   }
 
   let payload: Record<string, unknown>;
