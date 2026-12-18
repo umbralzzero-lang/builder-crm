@@ -17,7 +17,7 @@ export default definirConfig({
   marca: {
     // Nombre de trabajo: se cambia aqui cuando se elija la marca definitiva.
     nombre: "Real property",
-    nombreCorto: "Real property",
+    nombreCorto: "Real",
     descripcion: "CRM inmobiliario con agente de IA en WhatsApp, Instagram y Messenger.",
     logo: "/marca/logo.png",
     icono: "/marca/icono.png",
